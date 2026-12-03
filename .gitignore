@@ -1,0 +1,77 @@
+# Byte-compiled / optimized files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables & secrets
+.env
+.env.*
+!.env.example
+
+# Testing & Type Checking
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+coverage.xml
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# Models & Large Artefacts
+models/*
+!models/.gitkeep
+
+# Raw and Interim Data (Strict privacy & large file exclusions)
+data/raw/cvs/*
+!data/raw/cvs/.gitkeep
+data/raw/jobs/*
+!data/raw/jobs/.gitkeep
+data/interim/*
+!data/interim/.gitkeep
+# Downloaded Hugging Face datasets (contain real CVs / personal data)
+data/raw/**/hf/
+*.tar.gz
+*.parquet
+*.arrow
+*.bin
+
+# IDEs & OS files
+.vscode/
+.idea/
+*.swp
+*~
+Thumbs.db
+Desktop.ini
+
+# Docker / DB data volumes
+pgdata/
+qdrant_storage/
+logs/
+*.log
+# Extraction predictions of real CVs (personal data); scores and reports are versioned
+data/evaluation/**/predictions/
+
+# Local build outputs (Kaggle packages, downloads)
+build/
+
+# React interface: packages and build output (npm install / npm run build in web/)
+web/node_modules/
+web/dist/
+
+# MLflow tracking store (python scripts/mlflow_sync.py rebuilds it from data/evaluation/)
+mlruns/
+mlartifacts/
+
+# Google OAuth client and token (scripts/google_calendar_setup.py): never commit
+secrets/
+
+# Fine-tuned LoRA adapters and checkpoints (Step 9): large, kept on Kaggle
+*.safetensors
+data/evaluation/finetune/adapter/

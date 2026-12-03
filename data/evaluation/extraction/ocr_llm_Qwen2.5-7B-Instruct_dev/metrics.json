@@ -1,0 +1,245 @@
+{
+  "config": {
+    "run_name": "ocr_llm_Qwen2.5-7B-Instruct_dev",
+    "engine": "ocr_llm",
+    "model": "Qwen/Qwen2.5-7B-Instruct",
+    "adapter": null,
+    "split": "dev",
+    "sources": "real,synthetic",
+    "limit": null,
+    "max_minutes": 240.0,
+    "planned_documents": 71,
+    "device": "cuda",
+    "dtype": "float16"
+  },
+  "documents": 71,
+  "errors": 1,
+  "error_docs": [
+    "resume_0a01a2f51fc21218"
+  ],
+  "mean_seconds_per_document": 90.4,
+  "overall": {
+    "cvs": 71,
+    "experience": {
+      "precision": 0.9016393442622951,
+      "recall": 0.8638743455497382,
+      "f1": 0.8823529411764706,
+      "date_exact": 0.9565217391304348,
+      "date_year": 0.9658385093167702
+    },
+    "education": {
+      "precision": 0.9545454545454546,
+      "recall": 0.8936170212765957,
+      "f1": 0.9230769230769231
+    },
+    "skills": {
+      "precision": 0.6782469267771245,
+      "recall": 0.4771739130434783,
+      "f1": 0.560214475809878,
+      "technical_recall": 0.5137777777777778
+    },
+    "identity": {
+      "cvs": 44,
+      "accuracy": 0.9319727891156463,
+      "hallucinations": 12
+    },
+    "overall_f1": 0.788548113354424
+  },
+  "by": {
+    "source": {
+      "real": {
+        "cvs": 60,
+        "experience": {
+          "precision": 0.8895705521472392,
+          "recall": 0.847953216374269,
+          "f1": 0.8682634730538922,
+          "date_exact": 0.958041958041958,
+          "date_year": 0.9615384615384616
+        },
+        "education": {
+          "precision": 0.9466666666666667,
+          "recall": 0.8765432098765432,
+          "f1": 0.9102564102564102
+        },
+        "skills": {
+          "precision": 0.6612623045744065,
+          "recall": 0.4528158295281583,
+          "f1": 0.5375386695346366,
+          "technical_recall": 0.4872881355932203
+        },
+        "identity": {
+          "cvs": 33,
+          "accuracy": 0.9029126213592233,
+          "hallucinations": 12
+        },
+        "overall_f1": 0.7720195176149797
+      },
+      "synthetic": {
+        "cvs": 11,
+        "experience": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "date_exact": 0.9444444444444444,
+          "date_year": 1.0
+        },
+        "education": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "skills": {
+          "precision": 0.8819444444444444,
+          "recall": 0.9621212121212122,
+          "f1": 0.9202898550724637,
+          "technical_recall": 0.9603174603174603
+        },
+        "identity": {
+          "cvs": 11,
+          "accuracy": 1.0,
+          "hallucinations": 0
+        },
+        "overall_f1": 0.9734299516908212
+      }
+    },
+    "input_type": {
+      "docx": {
+        "cvs": 5,
+        "experience": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "date_exact": 0.9375,
+          "date_year": 1.0
+        },
+        "education": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "skills": {
+          "precision": 0.8769230769230769,
+          "recall": 0.9661016949152542,
+          "f1": 0.9193548387096773,
+          "technical_recall": 0.9649122807017544
+        },
+        "identity": {
+          "cvs": 5,
+          "accuracy": 1.0,
+          "hallucinations": 0
+        },
+        "overall_f1": 0.9731182795698924
+      },
+      "scanned_pdf": {
+        "cvs": 60,
+        "experience": {
+          "precision": 0.8895705521472392,
+          "recall": 0.847953216374269,
+          "f1": 0.8682634730538922,
+          "date_exact": 0.958041958041958,
+          "date_year": 0.9615384615384616
+        },
+        "education": {
+          "precision": 0.9466666666666667,
+          "recall": 0.8765432098765432,
+          "f1": 0.9102564102564102
+        },
+        "skills": {
+          "precision": 0.6612623045744065,
+          "recall": 0.4528158295281583,
+          "f1": 0.5375386695346366,
+          "technical_recall": 0.4872881355932203
+        },
+        "identity": {
+          "cvs": 33,
+          "accuracy": 0.9029126213592233,
+          "hallucinations": 12
+        },
+        "overall_f1": 0.7720195176149797
+      },
+      "text_pdf": {
+        "cvs": 6,
+        "experience": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "date_exact": 0.95,
+          "date_year": 1.0
+        },
+        "education": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "skills": {
+          "precision": 0.8860759493670886,
+          "recall": 0.958904109589041,
+          "f1": 0.9210526315789473,
+          "technical_recall": 0.9565217391304348
+        },
+        "identity": {
+          "cvs": 6,
+          "accuracy": 1.0,
+          "hallucinations": 0
+        },
+        "overall_f1": 0.9736842105263158
+      }
+    },
+    "language": {
+      "en": {
+        "cvs": 66,
+        "experience": {
+          "precision": 0.8959537572254336,
+          "recall": 0.856353591160221,
+          "f1": 0.8757062146892656,
+          "date_exact": 0.9602649006622517,
+          "date_year": 0.9635761589403974
+        },
+        "education": {
+          "precision": 0.9506172839506173,
+          "recall": 0.8850574712643678,
+          "f1": 0.9166666666666666
+        },
+        "skills": {
+          "precision": 0.6744057490326147,
+          "recall": 0.4685883222468588,
+          "f1": 0.5529664000777819,
+          "technical_recall": 0.5054495912806539
+        },
+        "identity": {
+          "cvs": 39,
+          "accuracy": 0.9212598425196851,
+          "hallucinations": 12
+        },
+        "overall_f1": 0.7817797604779048
+      },
+      "fr": {
+        "cvs": 5,
+        "experience": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "date_exact": 0.9,
+          "date_year": 1.0
+        },
+        "education": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "skills": {
+          "precision": 0.7903225806451613,
+          "recall": 0.9074074074074074,
+          "f1": 0.8448275862068966,
+          "technical_recall": 0.8958333333333334
+        },
+        "identity": {
+          "cvs": 5,
+          "accuracy": 1.0,
+          "hallucinations": 0
+        },
+        "overall_f1": 0.9482758620689656
+      }
+    }
+  }
+}
